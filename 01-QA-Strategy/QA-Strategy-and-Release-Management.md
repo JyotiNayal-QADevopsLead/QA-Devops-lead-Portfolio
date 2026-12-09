@@ -56,4 +56,3 @@ Before recommending a release:
 A structured testing process, clear team responsibilities, better defect visibility and informed release decisions.
 
 ---
-**Note:** This is an illustrative portfolio case study based on QA leadership responsibilities. It does not contain confidential company information or claim unverified project metrics.
