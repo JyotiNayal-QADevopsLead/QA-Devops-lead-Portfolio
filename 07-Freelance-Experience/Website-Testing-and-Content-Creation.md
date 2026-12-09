@@ -55,4 +55,3 @@ Performed manual website testing activities, including:
 
 Freelance work has provided practical exposure to website quality evaluation, user experience checks, content development, and digital publishing while continuing to build on my software QA background.
 
-*Note: This portfolio entry describes the activities performed. Add screenshots, test cases, and defect examples only when they are genuine, verified, and approved for public sharing.*
